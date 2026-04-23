@@ -1,1 +1,1 @@
-This project is for an assignment.
+This project is for an assginment.
